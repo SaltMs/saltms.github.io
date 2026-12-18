@@ -123,6 +123,16 @@ kbd {
 
 /* ---------- hero ---------- */
 .hero { display: flex; flex-direction: column; gap: 28px; padding-bottom: 96px; }
+.labs {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 10px;
+  padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+  font-family: var(--f-mono); font-size: 13px; text-decoration: none; color: var(--ink);
+  transition: border-color .15s, background-color .15s;
+}
+.labs .go { color: var(--accent); transition: transform .2s; }
+.labs .ext { color: var(--muted); }
+.labs:hover { border-color: var(--accent); background: var(--accent-soft); }
+.labs:hover .go { transform: translateX(3px); }
 .eyebrow { display: flex; flex-direction: column; gap: 2px; font-family: var(--f-mono); font-size: 13px; line-height: 1.5; }
 .eyebrow p { margin: 0; overflow-wrap: anywhere; }
 .eyebrow .cmd { color: var(--ink); }
@@ -380,6 +390,7 @@ button.skill[aria-pressed="true"] sup { color: var(--accent-ink); }
 
   <main id="top">
     <header class="hero">
+      <a class="labs" href="/saltlabs/"><span class="dot" aria-hidden="true"></span><span data-l="en">my games</span><span data-l="tr">oyunlarım</span> <span class="ext">· saltlabs/</span><span class="go" aria-hidden="true">→</span></a>
       <div class="eyebrow">
         <p class="cmd"><span class="pr" aria-hidden="true">murat@istanbul ~ %</span> whoami</p>
         <p class="res"><span data-l="en">management information systems · istanbul, türkiye</span><span data-l="tr">yönetim bilişim sistemleri · istanbul, türkiye</span></p>
